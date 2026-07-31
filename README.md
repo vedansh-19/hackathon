@@ -1,5 +1,7 @@
 # 🚀 LaunchCoach — AI Hackathon Project Coach
 
+**🌐 Live Website:** [Click here to view the live project](https://YOUR-RENDER-URL-HERE.onrender.com)
+
 An AI-powered coaching agent that turns raw project ideas into structured build plans, pitch outlines, and demo roadmaps. Built for hackathon teams who want to ship fast.
 
 ---
